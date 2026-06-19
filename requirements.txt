@@ -126,7 +126,7 @@ tldextract==3.4.4
 tqdm==4.65.0
 tweepy==4.14.0
 typing-inspect==0.8.0
-ujson==5.7.0
+ujson==5.13.0
 urllib3==1.26.16
 uvicorn==0.22.0
 vine==5.0.0
